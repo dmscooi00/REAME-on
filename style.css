@@ -1,0 +1,463 @@
+/* =========================================
+   1. 기본 설정 (Basic Settings)
+   ========================================= */
+
+/* 모든 요소의 기본 여백을 초기화 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 웹페이지 전체 기본 글꼴 및 배경 설정 */
+body {
+    font-family: 'Gowun Dodum', sans-serif;
+    background-color: #FFFDF5; /* 전체 배경색: 따뜻한 아이보리 */
+    color: #456B55; /* 기본 글자색: 진한 초록색 */
+    line-height: 1.7; /* 글자 줄 사이 간격 */
+}
+
+
+/* =========================================
+   2. 메인 화면 (Hero Section)
+   ========================================= */
+
+.hero {
+    /* 메인 화면의 높이 설정 */
+    height: 100vh;
+    min-height: 600px;
+
+    /* 배경 이미지 설정 */
+    /* 원하는 여름 들판 사진이 있다면 아래 경로를 수정 */
+    background-image:
+        linear-gradient(
+            rgba(30, 70, 65, 0.20),
+            rgba(30, 70, 65, 0.35)
+        ),
+        url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=85');
+
+    background-size: cover; /* 이미지가 화면 전체를 채우도록 설정 */
+    background-position: center; /* 이미지 중앙 정렬 */
+
+    /* 메인 글자를 화면 정중앙에 배치 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+/* 메인 화면의 글자 영역 */
+.hero-content {
+    padding: 30px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* 메인 화면 상단 작은 문구 */
+.hero-subtitle {
+    font-size: 15px;
+    letter-spacing: 5px; /* 글자 사이 간격 */
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* 메인 제목 */
+.hero h1 {
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 75px;
+    line-height: 1.2;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+/* 메인 설명 문구 */
+.hero-description {
+    font-size: 20px;
+    line-height: 1.9;
+    margin-bottom: 40px;
+}
+
+/* 메인 화면 버튼 */
+.main-button {
+    display: inline-block;
+    padding: 13px 30px;
+
+    border: 1px solid white;
+    border-radius: 30px;
+
+    color: white;
+    text-decoration: none;
+
+    font-size: 13px;
+    letter-spacing: 2px;
+
+    transition: all 0.3s ease;
+}
+
+/* 메인 버튼에 마우스를 올렸을 때 */
+.main-button:hover {
+    background-color: white;
+    color: #456B55;
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   3. 소개 영역 (Introduction Section)
+   ========================================= */
+
+.introduction {
+    padding: 110px 20px;
+    text-align: center;
+
+    background: linear-gradient(
+        to bottom,
+        #EAF5E5,
+        #FFFDF5
+    );
+}
+
+/* 각 영역의 작은 영문 제목 */
+.section-label {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    color: #8BAE91;
+    margin-bottom: 18px;
+}
+
+/* 소개 영역 제목 */
+.introduction h2 {
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 35px;
+    margin-bottom: 30px;
+    color: #456B55;
+}
+
+/* 소개 영역 설명 */
+.intro-text {
+    font-size: 17px;
+    line-height: 2.2;
+    color: #6F806F;
+}
+
+
+/* =========================================
+   4. 플레이리스트 영역 (Playlist Section)
+   ========================================= */
+
+.playlist {
+    padding: 100px 8% 120px;
+    background-color: #FFFDF5;
+}
+
+/* 플레이리스트 제목 영역 */
+.playlist-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* 플레이리스트 메인 제목 */
+.playlist-heading h2 {
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 42px;
+    color: #456B55;
+    margin-bottom: 15px;
+}
+
+/* 플레이리스트 설명 문구 */
+.playlist-heading > p:last-child {
+    font-size: 16px;
+    color: #8B9B88;
+}
+
+
+/* =========================================
+   5. 음악 카드 배치 (Song Cards)
+   ========================================= */
+
+/* 세 개의 음악 카드를 가로로 배치 */
+.song-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px; /* 카드 사이 간격 */
+
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 각각의 음악 카드 */
+.song-card {
+    flex: 1;
+    max-width: 350px;
+
+    background-color: #FFFFFF;
+    border-radius: 20px;
+
+    overflow: hidden; /* 이미지가 카드 모서리를 벗어나지 않도록 설정 */
+
+    box-shadow: 0 8px 25px rgba(69, 107, 85, 0.10);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 마우스를 카드에 올렸을 때 */
+.song-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow: 0 15px 35px rgba(69, 107, 85, 0.18);
+}
+
+
+/* =========================================
+   6. 음악 썸네일 이미지 (Song Images)
+   ========================================= */
+
+/* 이미지 영역 */
+.song-image {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+}
+
+/* 실제 썸네일 이미지 */
+.song-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover; /* 이미지 비율을 유지하면서 영역을 채움 */
+
+    transition: transform 0.5s ease;
+}
+
+/* 이미지에 마우스를 올리면 확대 */
+.song-card:hover .song-image img {
+    transform: scale(1.08);
+}
+
+
+/* =========================================
+   7. 음악 정보 (Song Information)
+   ========================================= */
+
+/* 음악 정보가 들어가는 영역 */
+.song-info {
+    padding: 25px;
+}
+
+/* 음악 번호 */
+.song-number {
+    display: inline-block;
+
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    color: #9AB89A;
+    margin-bottom: 10px;
+}
+
+/* 노래 제목 */
+.song-info h3 {
+    font-size: 23px;
+    color: #456B55;
+    margin-bottom: 5px;
+}
+
+/* 가수 이름 */
+.artist {
+    font-size: 15px;
+    color: #8BAE91;
+    margin-bottom: 20px;
+}
+
+/* 노래에 대한 개인적인 감상 */
+.song-comment {
+    font-size: 14px;
+    color: #788578;
+
+    line-height: 1.9;
+    min-height: 80px;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   8. 유튜브 재생 버튼 (Play Button)
+   ========================================= */
+
+/* 재생 버튼 기본 디자인 */
+.listen-button {
+    display: inline-block;
+
+    padding: 10px 22px;
+
+    border-radius: 25px;
+    background-color: #DCEBD7;
+
+    color: #456B55;
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    transition: all 0.3s ease;
+}
+
+/* 재생 버튼에 마우스를 올렸을 때 */
+.listen-button:hover {
+    background-color: #789D7B;
+    color: white;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   9. 마지막 화면 (Footer Section)
+   ========================================= */
+
+.footer {
+    padding: 90px 20px 30px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        to bottom,
+        #DDEED7,
+        #B9D6B4
+    );
+
+    color: #456B55;
+}
+
+/* 마지막 화면의 작은 영문 문구 */
+.footer-label {
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+/* 마지막 화면의 큰 제목 */
+.footer h2 {
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 35px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* 마지막 설명 문구 */
+.footer > p:not(.footer-label):not(.copyright) {
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* 저작권 표시 */
+.copyright {
+    margin-top: 70px;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(69, 107, 85, 0.2);
+
+    font-size: 11px;
+    color: #718D70;
+}
+
+
+/* =========================================
+   10. 애니메이션 효과 (Animation)
+   ========================================= */
+
+/* 메인 화면의 글자가 서서히 나타나는 효과 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   11. 반응형 웹 디자인 (Responsive Design)
+   ========================================= */
+
+/* 태블릿 및 작은 화면 */
+@media (max-width: 900px) {
+
+    /* 음악 카드를 세로로 배치 */
+    .song-container {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .song-card {
+        flex: 0 1 45%;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+    }
+}
+
+
+/* 스마트폰 화면 */
+@media (max-width: 600px) {
+
+    /* 메인 제목 크기 조정 */
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    /* 소개 영역 여백 조정 */
+    .introduction {
+        padding: 75px 20px;
+    }
+
+    .introduction h2 {
+        font-size: 26px;
+    }
+
+    .intro-text {
+        font-size: 14px;
+    }
+
+    /* 플레이리스트 영역 여백 조정 */
+    .playlist {
+        padding: 75px 20px;
+    }
+
+    .playlist-heading h2 {
+        font-size: 30px;
+    }
+
+    /* 음악 카드를 세로로 하나씩 배치 */
+    .song-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .song-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    /* 마지막 화면 제목 크기 조정 */
+    .footer h2 {
+        font-size: 27px;
+    }
+
+}
