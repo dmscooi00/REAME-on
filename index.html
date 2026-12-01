@@ -1,184 +1,152 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>MY LIFE, MY MUSIC | 나의 인생 명곡</title>
+    <!-- 홈페이지 제목을 수정하고 싶으면 아래 내용을 변경하세요. -->
+    <title>내 인생의 명곡 PLAYLIST</title>
 
     <!-- CSS 파일 연결 -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- 구글 폰트 연결 -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Nanum+Myeongjo:wght@400;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- 1. 메인 화면 (Hero Section) -->
-    <header class="hero">
+    <!-- 가을 낙엽 애니메이션 영역 -->
+    <div class="leaves" aria-hidden="true">
+        <span>🍂</span>
+        <span>🍁</span>
+        <span>🍂</span>
+        <span>🍁</span>
+        <span>🍂</span>
+        <span>🍁</span>
+    </div>
 
-        <div class="hero-content">
-            <p class="hero-subtitle">A BREEZY SUMMER DAY</p>
+    <!-- 홈페이지 상단 영역 -->
+    <header>
+        <p class="subtitle">AUTUMN PLAYLIST</p>
 
-            <h1>MY LIFE,<br>MY MUSIC</h1>
+        <!-- 원하는 홈페이지 제목을 입력하세요. -->
+        <h1>가을을 걷는 플레이리스트</h1>
 
-            <p class="hero-description">
-                바람이 불어오는 여름날,<br>
-                나의 기분을 바꿔주는 세 가지 노래.
-            </p>
-
-            <!-- 플레이리스트 영역으로 이동하는 버튼 -->
-            <a href="#playlist" class="main-button">
-                LISTEN TO MY PLAYLIST ↓
-            </a>
-        </div>
-
+        <!-- 홈페이지 소개 문구를 입력하세요. -->
+        <p class="intro">
+            쌀쌀한 바람과 물들어 가는 나뭇잎,
+            그리고 산책길을 함께하는 나의 인생 명곡.
+        </p>
     </header>
 
+    <!-- 노래 소개 전체 영역 -->
+    <main class="container">
 
-    <!-- 2. 나의 음악 취향 소개 (Introduction Section) -->
-    <section class="introduction">
+        <!-- 첫 번째 노래 -->
+        <section class="song-card">
+            <img src="song1.jpg" alt="DAY6 앨범 이미지">
 
-        <p class="section-label">ABOUT MY MUSIC</p>
+            <div class="song-info">
+                <span class="track-number">TRACK 01</span>
 
-        <h2>음악으로 만나는 나만의 여름</h2>
+                <h2>How to love</h2>
+                <h3>DAY6</h3>
 
-        <p class="intro-text">
-            기분전환이 필요한 순간이면 이어폰을 꽂고 볼륨을 높인다.<br>
-            익숙한 멜로디와 시원하게 불어오는 바람처럼,<br>
-            나에게 새로운 기분을 선물해 주는 세 곡을 소개한다.
-        </p>
+                <!-- 첫 번째 노래에 대한 간단한 소개 -->
+                <p class="song-description">
+                    경쾌한 밴드 사운드와 사랑에 대한
+                    이야기가 담긴 노래.
+                </p>
 
-    </section>
+                <!-- 첫 번째 노래를 좋아하는 이유를 입력하세요. -->
+                <p class="my-story">
+                    가사가 내 심정과 비슷해서 공감이 잘 되고,
+                    가볍게 듣기 좋다.
+                </p>
 
+                <!-- 첫 번째 노래 유튜브 링크 -->
+                <a class="youtube-button"
+                   href="https://www.youtube.com/watch?v=qCZm8abq8Co"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ▶ 노래 감상하기
+                </a>
+            </div>
+        </section>
 
-    <!-- 3. 나의 인생 명곡 플레이리스트 (Playlist Section) -->
-    <section class="playlist" id="playlist">
+        <!-- 두 번째 노래 -->
+        <section class="song-card">
+            <img src="song2.jpg" alt="can't be blue 앨범 이미지">
 
-        <div class="playlist-heading">
-            <p class="section-label">MY FAVORITE SONGS</p>
-            <h2>My Healing Playlist</h2>
-            <p>지금 이 순간, 나를 가장 기분 좋게 만드는 노래들</p>
-        </div>
+            <div class="song-info">
+                <span class="track-number">TRACK 02</span>
 
+                <h2>사랑이라 했던 말 속에서</h2>
+                <h3>can't be blue</h3>
 
-        <!-- 첫 번째 노래 카드 -->
-        <div class="song-container">
+                <!-- 두 번째 노래에 대한 간단한 소개 -->
+                <p class="song-description">
+                    개성 있는 악기 소리와 감성적인 분위기가
+                    어우러지는 노래.
+                </p>
 
-            <article class="song-card">
+                <!-- 두 번째 노래를 좋아하는 이유를 입력하세요. -->
+                <p class="my-story">
+                    다른 음악들에서는 쉽게 들어보지 못한
+                    독특한 악기 소리가 들려서 노래가 재미있다.
+                </p>
 
-                <!-- 썸네일 이미지: song1.jpeg -->
-                <div class="song-image">
-                    <img src="song1.jpeg" alt="빈칸을 채워주시오 앨범 이미지">
-                </div>
+                <!-- 두 번째 노래 유튜브 링크 -->
+                <a class="youtube-button"
+                   href="https://www.youtube.com/watch?v=Lvvhj79z_pU"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ▶ 노래 감상하기
+                </a>
+            </div>
+        </section>
 
-                <div class="song-info">
-                    <span class="song-number">01</span>
+        <!-- 세 번째 노래 -->
+        <section class="song-card">
+            <img src="song3.jpg" alt="Shukumei 앨범 이미지">
 
-                    <h3>빈칸을 채워주시오</h3>
+            <div class="song-info">
+                <span class="track-number">TRACK 03</span>
 
-                    <p class="artist">볼빨간사춘기</p>
+                <h2>Shukumei</h2>
+                <h3>OFFICIAL HIGE DANDISM</h3>
 
-                    <!-- 직접 작성할 개인적인 감상 -->
-                    <p class="song-comment">
-                        <!-- 이 부분에 첫 번째 노래를 좋아하는 이유를 작성하세요. -->
-                        이 노래를 들으면 건조하던 마음에 설렘이 가득 차면서 세상이 아름답고 예쁘게 보이는 듯한 느낌이 든다. 
-                    </p>
+                <!-- 세 번째 노래에 대한 간단한 소개 -->
+                <p class="song-description">
+                    인상적인 도입부와 에너지 넘치는
+                    밴드 사운드가 매력적인 노래.
+                </p>
 
-                    <!-- 유튜브 영상 연결 -->
-                    <a href="https://www.youtube.com/watch?v=5YzUlsoWOdY&list=RD5YzUlsoWOdY&start_radio=1"
-                       target="_blank" rel="noopener noreferrer" class="listen-button">
-                        PLAY SONG ↗
-                    </a>
-                </div>
+                <!-- 세 번째 노래를 좋아하는 이유를 입력하세요. -->
+                <p class="my-story">
+                    도입부가 너무 좋다.
+                    노래를 듣다 보면 몰입이 되는 느낌이다.
+                </p>
 
-            </article>
+                <!-- 세 번째 노래 유튜브 링크 -->
+                <a class="youtube-button"
+                   href="https://www.youtube.com/watch?v=-kgOFJG881I"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ▶ 노래 감상하기
+                </a>
+            </div>
+        </section>
 
+    </main>
 
-            <!-- 두 번째 노래 카드 -->
-            <article class="song-card">
+    <!-- 홈페이지 하단 영역 -->
+    <footer>
 
-                <!-- 썸네일 이미지: song2.jpeg -->
-                <div class="song-image">
-                    <img src="song2.jpeg" alt="툭 앨범 이미지">
-                </div>
+        <!-- 원하는 마무리 문구를 입력하세요. -->
+        <p>오늘의 산책도 좋은 음악과 함께.</p>
 
-                <div class="song-info">
-                    <span class="song-number">02</span>
-
-                    <h3>툭</h3>
-
-                    <p class="artist">최유리</p>
-
-                    <!-- 직접 작성할 개인적인 감상 -->
-                    <p class="song-comment">
-                        <!-- 이 부분에 두 번째 노래를 좋아하는 이유를 작성하세요. -->
-                        최유리의 포근한 음색이 따뜻하게 감싸주는 듯한 느낌이 드는 노래! 잔잔하게 위로 받고 힐링할 수 있는 것 같다.
-                    </p>
-
-                    <!-- 유튜브 영상 연결 -->
-                    <a href="https://www.youtube.com/watch?v=HD7Y7IQSUgs&list=RDHD7Y7IQSUgs&start_radio=1"
-                       target="_blank" rel="noopener noreferrer" class="listen-button">
-                        PLAY SONG ↗
-                    </a>
-                </div>
-
-            </article>
-
-
-            <!-- 세 번째 노래 카드 -->
-            <article class="song-card">
-
-                <!-- 썸네일 이미지: song3.jpeg -->
-                <div class="song-image">
-                    <img src="song3.jpeg" alt="Let's 앨범 이미지">
-                </div>
-
-                <div class="song-info">
-                    <span class="song-number">03</span>
-
-                    <h3>Let's</h3>
-
-                    <p class="artist">호피폴라</p>
-
-                    <!-- 직접 작성할 개인적인 감상 -->
-                    <p class="song-comment">
-                        <!-- 이 부분에 세 번째 노래를 좋아하는 이유를 작성하세요. -->
-                        시원한 음색과 함께 비트부터 신나고 마음이 붕 뜨는, 듣기만 해도 당장 바다로 여행을 떠나고픈 마음이 드는 찐힐링 곡!
-                    </p>
-
-                    <!-- 유튜브 영상 연결 -->
-                    <a href="https://www.youtube.com/watch?v=bN09Bg3pbaE&list=RDbN09Bg3pbaE&start_radio=1"
-                       target="_blank" rel="noopener noreferrer" class="listen-button">
-                        PLAY SONG ↗
-                    </a>
-                </div>
-
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- 4. 마무리 화면 (Footer Section) -->
-    <footer class="footer">
-
-        <p class="footer-label">A LITTLE MUSIC, A LOT OF HAPPINESS</p>
-
-        <h2>Let the wind blow,<br>Let the music play.</h2>
-
-        <p>
-            오늘도 나만의 플레이리스트와 함께<br>
-            조금 더 상쾌한 하루를!
-        </p>
-
-        <p class="copyright">
-            © 2026 MY LIFE, MY MUSIC. All rights reserved.
-        </p>
+        <!-- 제작자 이름을 입력하세요. -->
+        <p>2026 MY PLAYLIST | 제작자 이름</p>
 
     </footer>
 
