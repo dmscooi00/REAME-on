@@ -1,3 +1,93 @@
+
+/* 1. 전체 색상: 빈티지 크림, 짙은 녹색, 적갈색 */
+:root {
+    --paper: #f3ead8;
+    --ink: #292b24;
+    --green: #243d34;
+    --rust: #9b462f;
+    --muted: #625e51;
+    --line: #c7bca7;
+    --cream: #f5e6c6;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: var(--paper); font-family: Arial, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; line-height: 1.7; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid #bb7b38; outline-offset: 5px; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p { margin: 0; }
+.wrap { width: min(1120px, 90%); margin: 0 auto; }
+.eyebrow { font-size: .69rem; letter-spacing: .18em; font-weight: bold; }
+/* 2. 상단 메뉴 */
+.site-header { background: var(--green); color: var(--cream); border-bottom: 1px solid #ffffff25; }
+.nav-bar, .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.nav-bar { min-height: 68px; }
+.brand { display: flex; align-items: center; gap: 9px; font-size: .8rem; letter-spacing: .13em; font-weight: bold; }
+.brand-disc { width: 25px; height: 25px; border: 1px solid var(--cream); border-radius: 50%; background: repeating-radial-gradient(circle, transparent 0 3px, #e6d3aa80 4px 5px); }
+nav { display: flex; gap: 26px; font-size: .68rem; letter-spacing: .13em; }
+nav a:hover, .site-footer a:hover { text-decoration: underline; }
+/* 3. 첫 화면: 타이포그래피와 CSS로 만든 턴테이블 */
+.hero { background: var(--green); color: var(--cream); padding: 60px 0 50px; }
+.hero-inner { display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: center; }
+.hero h1 { font: bold clamp(4rem, 8vw, 7rem)/.91 Georgia, serif; letter-spacing: -.065em; margin: 25px 0 23px; }
+.hero h1 em { font-weight: normal; color: #e5b27b; }
+.hero-subtitle { font-size: 1.15rem; font-weight: bold; }
+.hero-text { font-size: .92rem; color: #d6d8c9; margin: 12px 0 24px; }
+.hero-link { display: inline-flex; align-items: center; gap: 28px; font-size: .85rem; border-bottom: 1px solid #e5b27b; padding: 8px 0; color: var(--cream); }
+.hero-link:hover { color: #e5b27b; }
+.turntable { aspect-ratio: 1.13; position: relative; background: linear-gradient(120deg,#ae8258,#d2ab79 48%,#a5774d); border: 7px solid #8c613f; border-radius: 10px; box-shadow: 0 12px 0 #12281f, 0 23px 35px #101a1870; }
+.turntable-record, .vinyl { border-radius: 50%; background: repeating-radial-gradient(circle,#242522 0 2px,#383a34 3px,#20211f 4px 7px); box-shadow: 2px 5px 9px #0006; }
+.turntable-record { position: absolute; width: 78%; aspect-ratio: 1; top: 5%; left: 4%; display: grid; place-items: center; }
+.record-label { width: 34%; aspect-ratio: 1; border-radius: 50%; background: #a74933; color: #f8e3b9; display: flex; align-items: center; justify-content: center; flex-direction: column; font: bold clamp(.7rem,1.7vw,1.2rem) Georgia,serif; border: 4px double #f8e3b9; }
+.record-label i { width: 8px; height: 8px; border-radius: 50%; background: #181916; margin: 8% 0; }
+.record-label small { font: .48rem Arial,sans-serif; letter-spacing: .1em; }
+.tonearm-base { position: absolute; width: 12%; aspect-ratio: 1; background: #252b29; border: 4px solid #d3c6ad; border-radius: 50%; right: 5%; top: 9%; }
+.tonearm { position: absolute; width: 4%; height: 59%; background: linear-gradient(90deg,#67665a,#f4e5c6,#837d6a); right: 9%; top: 13%; border-radius: 7px; transform: rotate(24deg); transform-origin: top center; box-shadow: 4px 2px 5px #0005; }
+.tonearm:after { content: ''; position: absolute; bottom: -6%; width: 160%; left: -30%; height: 13%; background: #252b29; border-radius: 2px; }
+.turntable-switch { position: absolute; width: 9%; aspect-ratio: 1; border-radius: 50%; right: 7%; bottom: 8%; background: #393d35; border: 3px solid #e3c6a3; }
+.deck-mark { position: absolute; bottom: 4%; left: 5%; font-size: .55rem; color: #332b24; letter-spacing: .13em; font-weight: bold; }
+.art-caption { display: flex; justify-content: space-between; margin-top: 24px; font-size: .62rem; letter-spacing: .14em; color: #d7cbb3; }
+/* 4. 레코드 진열대: 3열 카드와 실제 이미지 파일 */
+.collection { padding-top: 44px; padding-bottom: 55px; }
+.section-heading { display: flex; justify-content: space-between; align-items: end; border-bottom: 1px solid var(--line); padding-bottom: 17px; margin-bottom: 24px; }
+.section-heading .eyebrow, .about .eyebrow { color: var(--rust); }
+.section-heading h2, .about h2 { font: normal clamp(2.2rem,4.3vw,3.7rem)/1.1 Georgia,serif; letter-spacing: -.045em; margin-top: 5px; }
+.section-heading h2 span { color: var(--rust); }
+.collection-count { text-align: right; font-size: .69rem; letter-spacing: .09em; color: var(--muted); }
+.record-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.record-card { --accent: #953e2b; display: flex; flex-direction: column; padding: 19px; background: #faf3e5; border: 1px solid var(--line); border-top: 4px solid var(--accent); box-shadow: 3px 4px 0 #d7cbb6; }
+.moon { --accent: #39554a; }
+.dancing { --accent: #465274; }
+.card-index { display: flex; justify-content: space-between; font-size: .64rem; letter-spacing: .09em; color: var(--accent); font-weight: bold; margin-bottom: 14px; }
+.sleeve { position: relative; display: block; margin-bottom: 19px; padding-right: 12%; }
+.sleeve img { width: 100%; position: relative; z-index: 1; box-shadow: 3px 4px 7px #0003; transition: transform .3s ease; }
+.vinyl { position: absolute; width: 83%; aspect-ratio: 1; right: 0; top: 3%; transition: transform .35s ease; }
+.vinyl:after { content: ''; position: absolute; width: 27%; aspect-ratio: 1; background: var(--accent); border-radius: 50%; left: 36.5%; top: 36.5%; border: 3px double #f2dfba; }
+.sleeve:hover img { transform: translateX(-3px); }
+.sleeve:hover .vinyl { transform: translateX(7px) rotate(15deg); }
+.record-info h3 { font: bold clamp(1.5rem,2.45vw,2.1rem)/1.12 Georgia,serif; letter-spacing: -.04em; }
+.artist { font-size: .94rem; font-weight: bold; margin-top: 6px; }
+.album { font-size: .75rem; font-style: italic; color: var(--muted); margin-top: 3px; }
+.record-info { min-height: 112px; }
+.review { flex: 1; border-top: 1px solid var(--line); padding-top: 14px; margin: 5px 0 18px; }
+.review-label { color: var(--accent); font-size: .64rem; letter-spacing: .07em; font-weight: bold; margin-bottom: 8px; }
+.review > p:last-child { font-size: .85rem; line-height: 1.85; word-break: keep-all; overflow-wrap: break-word; }
+.listen { display: flex; gap: 9px; align-items: center; padding: 10px 12px; background: var(--accent); color: #fff8e9; font-size: .82rem; font-weight: bold; transition: filter .2s, transform .2s; }
+.listen:hover { filter: brightness(1.15); transform: translateY(-2px); }
+.play-icon { font-size: .72rem; }
+.arrow { margin-left: auto; font-size: 1rem; }
+/* 5. 하단 소개와 푸터 */
+.about { background: #e4d8bf; border-top: 1px solid var(--line); padding: 36px 0; }
+.about-inner { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; align-items: center; }
+.about-inner > p { font-size: .94rem; line-height: 1.9; word-break: keep-all; }
+.site-footer { background: var(--green); color: var(--cream); padding: 20px 0; font-size: .69rem; }
+.footer-inner > p:first-child, .footer-inner a { letter-spacing: .09em; }
+/* 6. 반응형: 태블릿과 스마트폰에서는 자동으로 레이아웃 변경 */
+@media (max-width: 900px) { .hero-inner { gap: 32px; } .record-grid { gap: 13px; } .record-card { padding: 13px; } .card-index { font-size: .55rem; } }
+@media (max-width: 700px) { .hero { padding: 40px 0 35px; } .hero-inner { grid-template-columns: 1fr; } .hero-art { max-width: 420px; width: 100%; margin: 0 auto; } .record-grid { grid-template-columns: 1fr; gap: 22px; } .record-card { padding: 20px; } .sleeve { max-width: 460px; width: 100%; margin-inline: auto; } .record-info { min-height: 0; margin-bottom: 12px; } .record-info h3 { font-size: 2rem; } .card-index { font-size: .65rem; } .about-inner { grid-template-columns: 1fr; gap: 18px; } .footer-inner { flex-wrap: wrap; } .nav-bar { min-height: 60px; } nav { gap: 12px; } .brand { font-size: .65rem; } }
+@media (max-width: 360px) { .brand-disc { display: none; } .hero h1 { font-size: 3.5rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+
 /* =========================================
    1. 기본 설정 (Basic Settings)
    ========================================= */
@@ -627,3 +717,4 @@ body {
         font-size: 23px;
     }
 }
+

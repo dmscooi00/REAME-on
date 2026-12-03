@@ -1,3 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Needle &amp; Groove | 내 인생의 명곡 PLAYLIST</title>
+    <!-- 같은 폴더의 CSS 파일과 연결합니다. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 상단 로고와 페이지 내부 이동 메뉴 -->
+    <header class="site-header" id="top">
+        <div class="wrap nav-bar">
+            <a class="brand" href="#top"><span class="brand-disc" aria-hidden="true"></span> NEEDLE &amp; GROOVE</a>
+            <nav aria-label="페이지 메뉴"><a href="#collection">COLLECTION</a><a href="#about">ABOUT</a></nav>
+        </div>
+    </header>
+    <main>
+        <!-- 홈페이지 제목과 소개 -->
+        <section class="hero" aria-labelledby="page-title">
+            <div class="wrap hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">PERSONAL RECORD COLLECTION <span> / </span> VOL. 01</p>
+                    <h1 id="page-title">Needle<br><em>&amp; Groove.</em></h1>
+                    <p class="hero-subtitle">내 인생의 명곡 PLAYLIST</p>
+                    <p class="hero-text">나를 깨우고, 새로운 하루를 만드는 음악들.<br>서로 다른 시대와 장르에서 탄생했지만, 내게 새로운 활력을 불어넣어 주는 세 곡의 음악을 소개한다. 반복되는 일상 속에서 음악은 하루의 분위기를 바꾸고, 익숙한 순간을 새롭게 만들어 준다.</p>
+                    <a class="hero-link" href="#collection">레코드 둘러보기 <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="turntable">
+                        <div class="turntable-record"><div class="record-label"><span> N &amp; G </span><i></i><small>33⅓ RPM</small></div></div>
+                        <div class="tonearm-base"></div><div class="tonearm"></div><div class="turntable-switch"></div>
+                        <span class="deck-mark">STEREO / HI-FI</span>
+                    </div>
+                    <p class="art-caption">FIG. 01 <span>THE ART OF LISTENING</span></p>
+                </div>
+            </div>
+        </section>
+        <!-- 각 노래는 독립된 section으로 구성합니다. -->
+        <section id="collection" class="collection wrap" aria-labelledby="collection-title">
+            <div class="section-heading">
+                <div><p class="eyebrow">THE RECORD SHELF</p><h2 id="collection-title">Selected records<span>.</span></h2></div>
+                <p class="collection-count">03 RECORDS <br>1970 — 2010</p>
+            </div>
+            <div class="record-grid">
+                <section class="record-card power" aria-labelledby="song1-title">
+                    <p class="card-index"><span>NO. 01</span><span>2010 / HIP-HOP</span></p>
+                    <!-- 이미지 파일명은 같은 폴더의 실제 파일명과 일치해야 합니다. -->
+                    <a class="sleeve" href="https://www.youtube.com/watch?v=k8JflBNovLE" target="_blank" rel="noopener noreferrer" aria-label="POWER 유튜브에서 감상 (새 탭)">
+                        <span class="vinyl" aria-hidden="true"></span><img src="song1.jpg" alt="붉은색 삼각형과 POWER 글자가 있는 자체 제작 레코드 재킷" width="800" height="800">
+                    </a>
+                    <div class="record-info"><h3 id="song1-title">POWER</h3><p class="artist">Kanye West</p><p class="album">My Beautiful Dark Twisted Fantasy</p></div>
+                    <div class="review"><p class="review-label">LISTENING NOTES / 감상평</p>
+                        <!-- 자신의 감상과 의견에 맞게 아래 문단을 수정하세요. -->
+                        <p>강렬한 드럼과 합창, 그리고 다양한 샘플링이 만들어 내는 에너지가 인상적인 곡이다. 무기력하거나 새로운 일을 시작할 때 듣기 좋으며, 서로 다른 음악적 요소들이 하나로 결합되는 과정 또한 매력적이다.</p>
+                    </div>
+                    <a class="listen" href="https://www.youtube.com/watch?v=k8JflBNovLE" target="_blank" rel="noopener noreferrer"><span class="play-icon" aria-hidden="true">▶</span> 유튜브에서 듣기 <span class="arrow" aria-hidden="true">↗</span></a>
+                </section>
+                <section class="record-card moon" aria-labelledby="song2-title">
+                    <p class="card-index"><span>NO. 02</span><span>1970 / JAZZ-ROCK</span></p>
+                    <a class="sleeve" href="https://www.youtube.com/watch?v=7kfYOGndVfU" target="_blank" rel="noopener noreferrer" aria-label="Moondance 유튜브에서 감상 (새 탭)">
+                        <span class="vinyl" aria-hidden="true"></span><img src="song2.jpg" alt="녹색 바탕에 초승달을 그린 자체 제작 레코드 재킷" width="800" height="800">
+                    </a>
+                    <div class="record-info"><h3 id="song2-title">Moondance</h3><p class="artist">Van Morrison</p><p class="album">Moondance</p></div>
+                    <div class="review"><p class="review-label">LISTENING NOTES / 감상평</p>
+                        <!-- 자신의 감상과 의견에 맞게 아래 문단을 수정하세요. -->
+                        <p>베이스와 피아노, 관악기가 자연스럽게 어우러지는 곡이다. 여유로운 리듬을 따라 듣다 보면 평범한 일상도 조금은 특별하게 느껴진다. 부담 없이 하루를 시작하고 싶을 때 듣기 좋은 음악이다.</p>
+                    </div>
+                    <a class="listen" href="https://www.youtube.com/watch?v=7kfYOGndVfU" target="_blank" rel="noopener noreferrer"><span class="play-icon" aria-hidden="true">▶</span> 유튜브에서 듣기 <span class="arrow" aria-hidden="true">↗</span></a>
+                </section>
+                <section class="record-card dancing" aria-labelledby="song3-title">
+                    <p class="card-index"><span>NO. 03</span><span>1984 / POP ROCK</span></p>
+                    <a class="sleeve" href="https://www.youtube.com/watch?v=129kuDCQtHs" target="_blank" rel="noopener noreferrer" aria-label="Dancing in the Dark 유튜브에서 감상 (새 탭)">
+                        <span class="vinyl" aria-hidden="true"></span><img src="song3.jpg" alt="남색 바탕과 주황색 사선의 자체 제작 레코드 재킷" width="800" height="800">
+                    </a>
+                    <div class="record-info"><h3 id="song3-title">Dancing in the Dark</h3><p class="artist">Bruce Springsteen</p><p class="album">Born in the U.S.A.</p></div>
+                    <div class="review"><p class="review-label">LISTENING NOTES / 감상평</p>
+                        <!-- 자신의 감상과 의견에 맞게 아래 문단을 수정하세요. -->
+                        <p>경쾌한 신시사이저와 힘 있는 드럼, 거친 보컬이 조화를 이루는 곡이다. 단순하면서도 인상적인 멜로디가 반복되는 일상에 활력을 더해 준다. 새로운 하루를 시작할 힘이 필요할 때 듣고 싶은 음악이다.</p>
+                    </div>
+                    <a class="listen" href="https://www.youtube.com/watch?v=129kuDCQtHs" target="_blank" rel="noopener noreferrer"><span class="play-icon" aria-hidden="true">▶</span> 유튜브에서 듣기 <span class="arrow" aria-hidden="true">↗</span></a>
+                </section>
+            </div>
+        </section>
+        <!-- 홈페이지의 선정 기준 -->
+        <section id="about" class="about" aria-labelledby="about-title"><div class="wrap about-inner">
+            <div><p class="eyebrow">A NOTE FROM THE COLLECTOR</p><h2 id="about-title">Why these<br>three records?</h2></div>
+            <!-- 본인의 음악 선정 기준에 맞게 수정하세요. -->
+            <p>세 곡은 서로 다른 장르와 음악적 개성을 지니고 있지만, 모두 일상에 활력을 불어넣어 준다는 공통점이 있다. 때로는 강렬하게, 때로는 여유롭게 나를 깨우는 음악들이다. 새로운 하루를 시작하는 사람들과 이 음악들을 공유하고 싶어 선정하게 되었다.</p>
+        </div></section>
+    </main>
+    <footer class="site-footer"><div class="wrap footer-inner"><p>NEEDLE &amp; GROOVE <span> / </span> 2026</p><p>오픈소스개발과활용 · 미니 홈페이지 프로젝트</p><a href="#top">BACK TO TOP ↑</a></div></footer>
+</body>
+</html>
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -269,3 +365,4 @@
 
 </body>
 </html>
+
